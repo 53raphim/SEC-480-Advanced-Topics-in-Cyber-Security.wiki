@@ -22,3 +22,15 @@ You have been assigned your own physical server, located in a tiny data center i
 
 <img width="419" height="146" alt="{22F08B75-A9A2-4F5B-B962-93CA259FFCD5}" src="https://github.com/user-attachments/assets/4e3ae3e6-8d87-46da-a92f-0a660bd9dee6" />
 
+## Configuring the Management Network
+
+1. In the console, hit F2 and enter your password. Then, go to Configure Management Network.
+
+<img width="767" height="335" alt="{4BA40988-40D5-4DF2-B297-20A8C9FBEEBF}" src="https://github.com/user-attachments/assets/def99e1c-e250-4222-b16e-e43c638741d3" />
+
+2. Set a static IP address with your given ESXI IP address.
+
+<img width="628" height="295" alt="{28C7B033-75FD-420C-9817-F822AEE81BC7}" src="https://github.com/user-attachments/assets/a64090a4-7225-4cf8-9676-9d6975e73276" />
+
+
+3. 
