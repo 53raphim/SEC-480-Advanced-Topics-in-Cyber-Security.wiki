@@ -103,12 +103,25 @@ You have been assigned your own physical server, located in a tiny data center i
 15. In vyos, enter the following commands:
 
 > configure
+
 > show interfaces
+
 > delete interfaces ethernet eth0 hw-id
+
 > delete interfaces ethernet eth1 hw-id
+
 > commit
+
 > save
+
 > set interfaces ethernet eth0 address dhcp
+
 > set service ssh listen-address 0.0.0.0 
+
 > commit 
+
 > save
+
+> exit
+
+> poweroff
