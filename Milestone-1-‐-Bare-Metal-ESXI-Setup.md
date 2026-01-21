@@ -100,4 +100,15 @@ You have been assigned your own physical server, located in a tiny data center i
 
 <img width="87" height="46" alt="{1E51FD8E-6789-4B61-A5B5-C27F9C7AF044}" src="https://github.com/user-attachments/assets/e286c145-b2c3-4ba4-9093-b36d7a7eafc7" />
 
-15. 
+15. In vyos, enter the following commands:
+
+> configure
+> show interfaces
+> delete interfaces ethernet eth0 hw-id
+> delete interfaces ethernet eth1 hw-id
+> commit
+> save
+> set interfaces ethernet eth0 address dhcp
+> set service ssh listen-address 0.0.0.0 
+> commit 
+> save
