@@ -136,7 +136,7 @@ You have been assigned your own physical server, located in a tiny data center i
 
 > delete interfaces ethernet eth0 address dhcp
 
-> set interfaces ethernet eth0 address 192.168.3.20/24 # This is your fw-eth0 IP!!!
+> set interfaces ethernet eth0 address 192.168.3.X/24 # This is your fw-eth0 IP!!!
 
 > commit
 
@@ -173,3 +173,21 @@ You have been assigned your own physical server, located in a tiny data center i
 > commit
 
 > save
+
+18. You should be able to ping google.com now from your vyos box. If it doesn't work, go back and troubleshoot. 
+
+<img width="718" height="205" alt="{8B6223D3-BE66-47C2-80FA-B5F57BB27F90}" src="https://github.com/user-attachments/assets/cd1b6219-cfd6-4123-b96e-58a896925402" />
+
+19. Next, we are making an xubuntu VM. In the Virtual Machines tab, Select Create / Register VM, hit next, and use the following configuration options:
+
+<img width="670" height="256" alt="{7019FD82-73D6-4C49-A265-F2A552860691}" src="https://github.com/user-attachments/assets/f7af98eb-e713-437e-b0c2-6c85be43328a" />
+
+20. Put it on datastore2.
+
+<img width="679" height="314" alt="{94AAD03A-2DAC-44CC-B8FB-87B6C369C2CA}" src="https://github.com/user-attachments/assets/a8f41f4f-dc7c-4859-afef-35a4e5ae16cf" />
+
+21. Add 2 CPU cores, 3 GB RAM, and 30 GB storage in the hard disk. Make sure to thin provision it. Set the network adapter to VM Network and attach the datastore ISO for xubuntu. Finish and create the VM.
+
+22. Enter the VM and let it install.
+
+<img width="520" height="189" alt="{58E0ED4D-405E-4EFB-B4CE-ED42FAB7C751}" src="https://github.com/user-attachments/assets/2b4e3819-8254-427f-8028-97201ccb1dce" />
