@@ -10,4 +10,15 @@ You have been assigned your own physical server, located in a tiny data center i
 
 <img width="667" height="234" alt="{46D0F399-893A-475D-8626-0BE33A26347E}" src="https://github.com/user-attachments/assets/0ca76025-09ed-46ae-b568-f0573f6673fe" />
 
-3. 
+3. Reboot through the Power Control tab, wait for it to load, enter boot menu and select your ISO.
+
+<img width="164" height="165" alt="{A164D24F-84BE-4BEE-ACE6-C88F8B8EA9D5}" src="https://github.com/user-attachments/assets/d21d3ad8-da0f-40b8-8793-97031b6a8fe8" />
+
+4. Continue with the ESXi installation.
+
+<img width="492" height="222" alt="{9B372EA1-37C1-405B-97E0-0D4DA8F35753}" src="https://github.com/user-attachments/assets/9fba83ca-6921-46dc-aa60-b488e2dc1ff5" />
+
+5. Remove the USB and reboot!
+
+<img width="419" height="146" alt="{22F08B75-A9A2-4F5B-B962-93CA259FFCD5}" src="https://github.com/user-attachments/assets/4e3ae3e6-8d87-46da-a92f-0a660bd9dee6" />
+
