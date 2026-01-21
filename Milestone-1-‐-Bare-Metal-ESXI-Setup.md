@@ -28,9 +28,18 @@ You have been assigned your own physical server, located in a tiny data center i
 
 <img width="767" height="335" alt="{4BA40988-40D5-4DF2-B297-20A8C9FBEEBF}" src="https://github.com/user-attachments/assets/def99e1c-e250-4222-b16e-e43c638741d3" />
 
-2. Set a static IP address with your given ESXI IP address.
+2. Set a static IP address with your given ESXI IP address. Apply the changes and restart the management network.
 
 <img width="628" height="295" alt="{28C7B033-75FD-420C-9817-F822AEE81BC7}" src="https://github.com/user-attachments/assets/a64090a4-7225-4cf8-9676-9d6975e73276" />
 
+3. Ensure that the screen says your proper IP address that you assigned.
 
-3. 
+<img width="405" height="79" alt="{97A0196D-3ED2-4BCC-9599-75190A58EECE}" src="https://github.com/user-attachments/assets/f135b69d-472e-425e-826a-b6e693530af4" />
+
+4. Given the IP you assigned is correct, enter that IP address into your browser. You should be able to see the VMware ESXi interface.
+
+<img width="449" height="440" alt="{32F86296-AB24-41B5-B39B-124FD68D99A8}" src="https://github.com/user-attachments/assets/7a436124-1f14-4371-8fcc-3d02d0a225ec" />
+
+## VMware ESXi Configuration
+
+1. 
