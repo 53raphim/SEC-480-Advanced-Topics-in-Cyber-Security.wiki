@@ -48,7 +48,7 @@ You have been assigned your own physical server, located in a tiny data center i
 
 <img width="1185" height="410" alt="{D5DE94FD-0441-47D0-B9BC-CCC4A7CBA95B}" src="https://github.com/user-attachments/assets/33051d88-c8d0-44dd-809e-8c636fcf71fd" />
 
-2. If you have a second drive (like I did and most do), go to the datastores tab, create a new datastore, and select default options for all.
+2. If you have a second drive (like I did and most do), go to the Datastores tab, create a new datastore, and select default options for all.
 
 <img width="1183" height="150" alt="{30617321-F9C3-4B82-A01C-743DB55D15E3}" src="https://github.com/user-attachments/assets/c50ff2a0-824c-4cab-94bf-2a58976cc48d" />
 
@@ -58,8 +58,34 @@ You have been assigned your own physical server, located in a tiny data center i
 
 <img width="739" height="367" alt="{2D8E0E6C-D7CF-4B3D-90BF-D0683D8A3BDD}" src="https://github.com/user-attachments/assets/c852c96d-7a3d-49ec-96da-6e79415f5f5d" />
 
-4. Select Upload in the ISOs folder and upload the ISOs you need. For this lab, I added xubuntu. This will take a minute to upload.
+4. Select Upload in the ISOs folder and upload the ISOs you need. For this lab, I added xubuntu and vyos. This will take a minute to upload.
 
 <img width="377" height="149" alt="{40276845-21BA-4AAD-B558-5E0ED149C48C}" src="https://github.com/user-attachments/assets/acc0dcf0-3113-49ae-bbca-ea11df091cc3" />
 
-5.
+5. In the Networking tab, select the Virtual Switches tab in the top row. Add a standard virtual switch named 480-WAN.
+
+<img width="795" height="350" alt="{B89A00C4-0DC1-48F2-922E-ED49DC6C21B1}" src="https://github.com/user-attachments/assets/9dcc3efd-fa59-48cd-9ebb-e1714edcc5c7" />
+
+6. Go back to the Networking tab, select Port Groups, and add a port group. This will also be named 480-WAN and use the virtual switch 480-WAN.
+
+<img width="478" height="296" alt="{04B74F86-951C-4D69-AD72-D5D2A3E68B81}" src="https://github.com/user-attachments/assets/535e3ffc-4677-4ee0-8320-eb5a8a5bd288" />
+
+7. Select the Virtual Machines tab and select Create / Register VM. Select Next, since you're creating a virtual machine. Name it 480-fw and copy the following configuration settings:
+
+<img width="665" height="327" alt="{146CEE82-1F20-4D87-B65B-BA869D29A2B4}" src="https://github.com/user-attachments/assets/d3d29c8d-c4e4-4a80-9e41-e35f22a64d09" />
+
+8. Put the VM on datastore2.
+
+<img width="681" height="310" alt="{093624A3-61A0-40E8-9E0B-1537D521BC1F}" src="https://github.com/user-attachments/assets/a90738ce-d15e-48b6-91fe-c86d7c4eca18" />
+
+9. Make sure the hard disk is thin provisioned.
+
+<img width="475" height="79" alt="{3FA94C84-F6B5-4888-97B0-806190F64563}" src="https://github.com/user-attachments/assets/dd77c7f7-ad84-48b9-aebb-a6a314a06760" />
+
+10. Add a network adapter, and configure one for VM network and the other for 480-WAN.
+
+<img width="653" height="120" alt="{2E00FF00-4C62-4A23-96D7-35C5F54ABE73}" src="https://github.com/user-attachments/assets/32aa96b8-6706-44d5-a98a-32b079005312" />
+
+11. For the CD/DVD Drive, select the vyos ISO you uploaded.
+
+<img width="630" height="60" alt="{723333B7-ABB7-487B-BDFF-94BC5031697F}" src="https://github.com/user-attachments/assets/03cfc22d-d3eb-4c7d-a937-566cb1f8cf1c" />
