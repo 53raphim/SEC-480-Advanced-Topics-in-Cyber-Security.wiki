@@ -89,3 +89,15 @@ You have been assigned your own physical server, located in a tiny data center i
 11. For the CD/DVD Drive, select the vyos ISO you uploaded.
 
 <img width="630" height="60" alt="{723333B7-ABB7-487B-BDFF-94BC5031697F}" src="https://github.com/user-attachments/assets/03cfc22d-d3eb-4c7d-a937-566cb1f8cf1c" />
+
+12. Confirm and create the VM. It might take a few minutes to load.
+
+13. Select the VM you created and enter the console. It should be booting vyos now.
+
+<img width="635" height="499" alt="{EF7FBE8D-4CB5-4354-B507-E10D51317CD5}" src="https://github.com/user-attachments/assets/9eb483ac-406d-45ce-a817-a98a61ed3ca3" />
+
+14. Once it boots, login with default "vyos/vyos" and enter "install image" into the console. The ISO you uploaded was most likely a rolling image, which means it needs to be installed again. Select "Yes" to continue. Go through all defaults and "yes"es. Reboot once you're done.
+
+<img width="87" height="46" alt="{1E51FD8E-6789-4B61-A5B5-C27F9C7AF044}" src="https://github.com/user-attachments/assets/e286c145-b2c3-4ba4-9093-b36d7a7eafc7" />
+
+15. 
