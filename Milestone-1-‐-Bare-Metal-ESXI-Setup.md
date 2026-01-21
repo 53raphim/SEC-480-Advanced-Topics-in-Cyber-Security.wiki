@@ -151,3 +151,25 @@ You have been assigned your own physical server, located in a tiny data center i
 > set interfaces ethernet eth1 description 480-WAN
 
 > set interfaces ethernet eth1 address 10.0.17.2/24 # This is your internal fw-eth1 IP. Everyone should have the same one since it's internal.
+
+> set system name-server 192.168.4.4
+
+> set system name-server 192.168.4.5
+
+> set service dns forwarding listen-address 10.0.17.2
+
+> set service dns forwarding allow-from 10.0.17.0/24
+
+> set service dns forwarding system
+
+> set nat source rule 10 source address 10.0.17.0/24
+
+> set nat source rule 10 outbound-interface eth0
+
+> set nat source rule 10 translation address masquerade
+
+> set system host-name 480-fw
+
+> commit
+
+> save
