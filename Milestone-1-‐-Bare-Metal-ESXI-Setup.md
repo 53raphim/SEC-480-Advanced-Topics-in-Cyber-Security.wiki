@@ -186,8 +186,14 @@ You have been assigned your own physical server, located in a tiny data center i
 
 <img width="679" height="314" alt="{94AAD03A-2DAC-44CC-B8FB-87B6C369C2CA}" src="https://github.com/user-attachments/assets/a8f41f4f-dc7c-4859-afef-35a4e5ae16cf" />
 
-21. Add 2 CPU cores, 3 GB RAM, and 30 GB storage in the hard disk. Make sure to thin provision it. Set the network adapter to VM Network and attach the datastore ISO for xubuntu. Finish and create the VM.
+21. Add 2 CPU cores, 3 GB RAM, and 30 GB storage in the hard disk. Make sure to thin provision it. Set the network adapter to VM Network and attach the datastore ISO for xubuntu. We are using VM Network first so we have initial internet access to configure the box. Finish and create the VM.
 
-22. Enter the VM and let it install.
+22. Enter the VM and select the default option. It may take a while to load on a black screen. Don't restart it, this is normal.
 
 <img width="520" height="189" alt="{58E0ED4D-405E-4EFB-B4CE-ED42FAB7C751}" src="https://github.com/user-attachments/assets/2b4e3819-8254-427f-8028-97201ccb1dce" />
+
+23. In the Ubuntu VM, open a Firefox tab and look up github.com/gmcyber/rangecontrol. Select the folder src > scripts/base-vms then ubuntu-desktop.sh. Copy all of it.
+
+<img width="639" height="354" alt="{6D3385F8-B73A-4857-A72D-8712C1D76D4C}" src="https://github.com/user-attachments/assets/dc96dbd2-1869-4fa7-8460-f7491b39eb34" />
+
+24. In a command prompt, type "sudo -i". Paste the commands into the elevated command prompt. Select "Y" and hit enter when needed. Once the tasks have completed, enter "shutdown -h now".
