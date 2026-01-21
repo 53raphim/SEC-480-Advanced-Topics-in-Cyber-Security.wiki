@@ -82,9 +82,7 @@ You have been assigned your own physical server, located in a tiny data center i
 
 <img width="475" height="79" alt="{3FA94C84-F6B5-4888-97B0-806190F64563}" src="https://github.com/user-attachments/assets/dd77c7f7-ad84-48b9-aebb-a6a314a06760" />
 
-10. Add a network adapter, and configure one for VM network and the other for 480-WAN.
-
-<img width="653" height="120" alt="{2E00FF00-4C62-4A23-96D7-35C5F54ABE73}" src="https://github.com/user-attachments/assets/32aa96b8-6706-44d5-a98a-32b079005312" />
+10. Add a network adapter, and configure both for VM Network. This is because we will need to grab DHCP IPs.
 
 11. For the CD/DVD Drive, select the vyos ISO you uploaded.
 
@@ -125,3 +123,31 @@ You have been assigned your own physical server, located in a tiny data center i
 > exit
 
 > poweroff
+
+16. Wait for it to reboot. Take a snapshot of the VM since this will be your base. In the settings, change the second network adapter to be for 480-WAN. Reenter the VM through the ESXi host client. 
+
+<img width="658" height="85" alt="{32D32F35-9FBD-4A71-A7C2-91E370891F10}" src="https://github.com/user-attachments/assets/2772418d-34b7-41c6-9676-721a9c1f9cdb" />
+
+17. In vyos, log in and enter the following commands:
+
+> show interfaces
+
+> configure
+
+> delete interfaces ethernet eth0 address dhcp
+
+> set interfaces ethernet eth0 address 192.168.3.20/24 # This is your fw-eth0 IP!!!
+
+> commit
+
+> save
+
+> ping 192.168.3.250 # This is the default gateway for the room!!! If it works, that means you have proper networking!
+
+> set protocols static route 0.0.0.0/0 next-hop 192.168.3.250
+
+> set interfaces ethernet eth0 description CYBERLAB
+
+> set interfaces ethernet eth1 description 480-WAN
+
+> set interfaces ethernet eth1 address 10.0.17.2/24 # This is your internal fw-eth1 IP. Everyone should have the same one since it's internal.
