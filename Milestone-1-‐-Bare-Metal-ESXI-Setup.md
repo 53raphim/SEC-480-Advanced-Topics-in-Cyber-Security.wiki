@@ -28,9 +28,11 @@ You have been assigned your own physical server, located in a tiny data center i
 
 <img width="767" height="335" alt="{4BA40988-40D5-4DF2-B297-20A8C9FBEEBF}" src="https://github.com/user-attachments/assets/def99e1c-e250-4222-b16e-e43c638741d3" />
 
-2. Set a static IP address with your given ESXI IP address. Apply the changes and restart the management network.
+2. Set a static IP address with your given ESXI IP address. Change your hostname as well. Apply the changes and restart the management network.
 
 <img width="628" height="295" alt="{28C7B033-75FD-420C-9817-F822AEE81BC7}" src="https://github.com/user-attachments/assets/a64090a4-7225-4cf8-9676-9d6975e73276" />
+
+<img width="634" height="273" alt="{DD5E50BD-65A0-4C1A-8D67-78A912B60EF6}" src="https://github.com/user-attachments/assets/16f09a6e-e8b1-4a6a-bca6-21e428892346" />
 
 3. Ensure that the screen says your proper IP address that you assigned.
 
@@ -42,4 +44,22 @@ You have been assigned your own physical server, located in a tiny data center i
 
 ## VMware ESXi Configuration
 
-1. 
+1. In the VMware ESXi interface, log in with root and your chosen password.
+
+<img width="1185" height="410" alt="{D5DE94FD-0441-47D0-B9BC-CCC4A7CBA95B}" src="https://github.com/user-attachments/assets/33051d88-c8d0-44dd-809e-8c636fcf71fd" />
+
+2. If you have a second drive (like I did and most do), go to the datastores tab, create a new datastore, and select default options for all.
+
+<img width="1183" height="150" alt="{30617321-F9C3-4B82-A01C-743DB55D15E3}" src="https://github.com/user-attachments/assets/c50ff2a0-824c-4cab-94bf-2a58976cc48d" />
+
+3. Select the second datastore you just added, select Datastore browser at the top, and make a new directory called ISOs.
+
+<img width="176" height="34" alt="{3E7FF273-2911-4B8A-ADDB-7A43B5602DE1}" src="https://github.com/user-attachments/assets/8c8f97f8-0d8b-4188-9e2a-49af5b37527d" />
+
+<img width="739" height="367" alt="{2D8E0E6C-D7CF-4B3D-90BF-D0683D8A3BDD}" src="https://github.com/user-attachments/assets/c852c96d-7a3d-49ec-96da-6e79415f5f5d" />
+
+4. Select Upload in the ISOs folder and upload the ISOs you need. For this lab, I added xubuntu. This will take a minute to upload.
+
+<img width="377" height="149" alt="{40276845-21BA-4AAD-B558-5E0ED149C48C}" src="https://github.com/user-attachments/assets/acc0dcf0-3113-49ae-bbca-ea11df091cc3" />
+
+5.
