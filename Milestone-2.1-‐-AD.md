@@ -20,6 +20,6 @@ Milestone 1 should be completed, we are going to augment our architecture furthe
 
 <img width="581" height="503" alt="{DC87ADAB-8FA6-43C8-B282-3B1DC638770B}" src="https://github.com/user-attachments/assets/80037f2d-f109-4ca1-8773-cec9fe1699de" />
 
-6. Change the settings for manual windows updates (Option 5), timezone to EST (Option 9), and install ALL updates one at a time (Option 6). The updates will take a while. There will be a lot to install, requiring multiple reboots.
+6. Change the settings for manual windows updates (Option 5), timezone to EST (Option 9), and install ALL updates one at a time (Option 6). The updates will take a while. There will be a lot to install, requiring multiple reboots. If it gets stuck for a while, try hitting a key or two to see if it moves.
 
 <img width="968" height="477" alt="{48ABC05E-2426-4310-A08B-10EDF5AE5BE0}" src="https://github.com/user-attachments/assets/4a236455-46e1-454b-8117-d558e808c9d2" />
