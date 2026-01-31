@@ -56,11 +56,11 @@ Milestone 1 should be completed, we are going to augment our architecture furthe
 
 > Set-DnsClientServerAddress -InterfaceAlias "Ethernet0" -ServerAddresses 10.0.17.4
 
-> Add-DnsServerResourceRecordA -Name "vcenter" -ZoneName "yourname.local" -IPv4Address 10.0.17.3
+> Add-DnsServerResourceRecordA -Name "vcenter" -ZoneName "seraphim.local" -IPv4Address 10.0.17.3
 
-> Add-DnsServerResourceRecordA -Name "480-fw" -ZoneName "yourname.local" -IPv4Address 10.0.17.2
+> Add-DnsServerResourceRecordA -Name "480-fw" -ZoneName "seraphim.local" -IPv4Address 10.0.17.2
 
-> Add-DnsServerResourceRecordA -Name "xubuntu-wan" -ZoneName "yourname.local" -IPv4Address 10.0.17.100
+> Add-DnsServerResourceRecordA -Name "xubuntu-wan" -ZoneName "seraphim.local" -IPv4Address 10.0.17.100
 
 > Add-DnsServerPrimaryZone -NetworkID "10.0.17.0/24" -ReplicationScope "Forest"
 
