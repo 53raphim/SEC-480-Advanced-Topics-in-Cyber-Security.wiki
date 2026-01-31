@@ -23,3 +23,13 @@ Milestone 1 should be completed, we are going to augment our architecture furthe
 6. Change the settings for manual windows updates (Option 5), timezone to EST (Option 9), and install ALL updates one at a time (Option 6). The updates will take a while. There will be a lot to install, requiring multiple reboots. If it gets stuck for a while, try hitting a key or two to see if it moves.
 
 <img width="968" height="477" alt="{48ABC05E-2426-4310-A08B-10EDF5AE5BE0}" src="https://github.com/user-attachments/assets/4a236455-46e1-454b-8117-d558e808c9d2" />
+
+7. Back in the ESXi Host Client, select the VM settings > Guest OS > Install VMWare Tools
+
+<img width="437" height="281" alt="image" src="https://github.com/user-attachments/assets/c7785b2c-f076-46f3-8ab8-704fe47c39dc" />
+
+8. This should mount the drive in your VM. Run the setup application. Restart your VM.
+
+<img width="769" height="278" alt="image" src="https://github.com/user-attachments/assets/ea3db6bb-3e07-441a-9f8c-d1b3bab9f87a" />
+
+9. Go to https://tinyurl.com/480sysprep and run each line in an elevated Powershell session. Uncomment all commented lines (except for needless ones such as write-host). The power config lines can be skipped. Reboot before running ‘C:\Windows\System32\Sysprep\sysprep.exe /oobe /generalize /unattend:C:\unattend.xml’.
