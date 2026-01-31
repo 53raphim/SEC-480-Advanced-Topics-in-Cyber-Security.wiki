@@ -47,3 +47,27 @@ Milestone 1 should be completed, we are going to augment our architecture furthe
 <img width="620" height="49" alt="image" src="https://github.com/user-attachments/assets/4b97342d-9fd6-4332-aeed-f44b26a9e7f3" />
 
 12. From your xubuntu box, log in and open an elevated command prompt. SSH into the dc01 box using the command "ssh Administrator@10.0.17.4" and enter the password you configured. Then, to configure the AD, enter the following commands:
+
+> powershell
+
+> Install-WindowsFeature -Name AD-Domain-Services -IncludeManagementTools
+
+> Install-ADDSForest -DomainName "seraphim.local" -DomainNetbiosName "SERAPHIM" -InstallDns -Force
+
+> Set-DnsClientServerAddress -InterfaceAlias "Ethernet0" -ServerAddresses 10.0.17.4
+
+> Add-DnsServerResourceRecordA -Name "vcenter" -ZoneName "yourname.local" -IPv4Address 10.0.17.3
+
+> Add-DnsServerResourceRecordA -Name "480-fw" -ZoneName "yourname.local" -IPv4Address 10.0.17.2
+
+> Add-DnsServerResourceRecordA -Name "xubuntu-wan" -ZoneName "yourname.local" -IPv4Address 10.0.17.100
+
+> Add-DnsServerPrimaryZone -NetworkID "10.0.17.0/24" -ReplicationScope "Forest"
+
+> Add-DnsServerResourceRecordPtr -Name "3" -ZoneName "17.0.10.in-addr.arpa" -PtrDomainName "vcenter.seraphim.local"
+
+> Add-DnsServerResourceRecordPtr -Name "2" -ZoneName "17.0.10.in-addr.arpa" -PtrDomainName "480-fw.seraphim.local"
+
+> Add-DnsServerResourceRecordPtr -Name "100" -ZoneName "17.0.10.in-addr.arpa" -PtrDomainName "xubuntu-wan.seraphim.local"
+
+> Add-DnsServerResourceRecordPtr -Name "4" -ZoneName "17.0.10.in-addr.arpa" -PtrDomainName "dc1.seraphim.local"
