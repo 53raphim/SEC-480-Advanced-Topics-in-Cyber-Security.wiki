@@ -70,4 +70,30 @@ Milestone 1 should be completed, we are going to augment our architecture furthe
 
 > Add-DnsServerResourceRecordPtr -Name "100" -ZoneName "17.0.10.in-addr.arpa" -PtrDomainName "xubuntu-wan.seraphim.local"
 
-> Add-DnsServerResourceRecordPtr -Name "4" -ZoneName "17.0.10.in-addr.arpa" -PtrDomainName "dc1.seraphim.local"
+> Add-DnsServerResourceRecordPtr -Name "4" -ZoneName "17.0.10.in-addr.arpa" -PtrDomainName "dc01.seraphim.local"
+
+> Set-ItemProperty -Path 'HKLM:\System\CurrentControlSet\Control\Terminal Server' -Name "fDenyTSConnections" -Value 0
+
+> Enable-NetFirewallRule -DisplayGroup "Remote Desktop"
+
+> Install-WindowsFeature -Name DHCP -IncludeManagementTools
+
+> Add-DhcpServerInDC -DnsName "dc01.seraphim.local" -IPAddress 10.0.17.4
+
+> Add-DhcpServerv4Scope -Name "480-WAN-Scope" -StartRange 10.0.17.101 -EndRange 10.0.17.150 -SubnetMask 255.255.255.0 -State Active
+
+> Set-DhcpServerv4OptionValue -ScopeId 10.0.17.0 -Router 10.0.17.2
+
+> Set-DhcpServerv4OptionValue -ScopeId 10.0.17.0 -DnsServer 10.0.17.4
+
+> New-ADUser -Name "seraphim-adm" -GivenName "seraphim" -Surname "admin" -SamAccountName "seraphim-adm" -UserPrincipalName "seraphim-adm@seraphim.local" -AccountPassword (ConvertTo-SecureString "PASSWORDGOESHERE!!!" -AsPlainText -Force) -Enabled $true -PasswordNeverExpires $true
+
+> Add-ADGroupMember -Identity "Domain Admins" -Members "seraphim-adm"
+
+> Get-ADDomain
+
+> Get-DnsServerResourceRecord -ZoneName "seraphim.local"
+
+> Get-DhcpServerv4Scope
+
+> Get-ADUser -Filter *
