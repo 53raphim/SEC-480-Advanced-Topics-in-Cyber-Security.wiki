@@ -86,7 +86,7 @@ Milestone 1 should be completed, we are going to augment our architecture furthe
 
 > Set-DhcpServerv4OptionValue -ScopeId 10.0.17.0 -DnsServer 10.0.17.4
 
-> New-ADUser -Name "seraphim-adm" -GivenName "seraphim" -Surname "admin" -SamAccountName "seraphim-adm" -UserPrincipalName "seraphim-adm@seraphim.local" -AccountPassword (ConvertTo-SecureString "PASSWORDGOESHERE!!!" -AsPlainText -Force) -Enabled $true -PasswordNeverExpires $true
+> New-ADUser -Name "seraphim-adm" -SamAccountName "seraphim-adm" -UserPrincipalName "seraphim-adm@seraphim.local" -AccountPassword (ConvertTo-SecureString "PASSWORDGOESHERE!!!" -AsPlainText -Force) -Enabled $true -PasswordNeverExpires $true
 
 > Add-ADGroupMember -Identity "Domain Admins" -Members "seraphim-adm"
 
