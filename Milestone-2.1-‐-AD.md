@@ -40,4 +40,10 @@ Milestone 1 should be completed, we are going to augment our architecture furthe
 
 <img width="426" height="150" alt="image" src="https://github.com/user-attachments/assets/b1972208-0951-4c8e-aab4-9c8cfd6f7b0e" />
 
-11. 
+11. Start up the VM again, change the password when prompted, and change the Network Adapter to 480-WAN. Set a static IP of 10.0.17.4 as well as a hostname of dc1. Set the DNS and gateway to point to 10.0.17.2 as well. Restart the computer so all the changes apply.
+
+<img width="392" height="452" alt="image" src="https://github.com/user-attachments/assets/4c16b0ba-3b3b-4212-840c-becfe28b06fe" />
+
+<img width="620" height="49" alt="image" src="https://github.com/user-attachments/assets/4b97342d-9fd6-4332-aeed-f44b26a9e7f3" />
+
+12. From your xubuntu box, log in and open an elevated command prompt. SSH into the dc01 box using the command "ssh Administrator@10.0.17.4" and enter the password you configured. Then, to configure the AD, enter the following commands:
