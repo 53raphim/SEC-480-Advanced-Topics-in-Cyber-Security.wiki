@@ -46,7 +46,7 @@ Milestone 1 should be completed, we are going to augment our architecture furthe
 
 <img width="620" height="49" alt="image" src="https://github.com/user-attachments/assets/4b97342d-9fd6-4332-aeed-f44b26a9e7f3" />
 
-12. From your xubuntu box, log in and open an elevated command prompt. SSH into the dc01 box using the command "ssh Administrator@10.0.17.4" and enter the password you configured. Then, to configure the AD, enter the following commands:
+12. From your xubuntu box, log in and open an elevated command prompt. SSH into the dc01 box using the command "ssh Administrator@10.0.17.4" and enter the password you configured. Then, to configure the AD, enter the following commands (replacing seraphim with your name):
 
 > powershell
 
