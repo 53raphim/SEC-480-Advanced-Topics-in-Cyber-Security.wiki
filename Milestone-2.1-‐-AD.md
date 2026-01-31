@@ -90,6 +90,8 @@ Milestone 1 should be completed, we are going to augment our architecture furthe
 
 > Add-ADGroupMember -Identity "Domain Admins" -Members "seraphim-adm"
 
+13. To verify the setup is complete, use the following commands:
+
 > Get-ADDomain
 
 > Get-DnsServerResourceRecord -ZoneName "seraphim.local"
