@@ -32,4 +32,12 @@ Milestone 1 should be completed, we are going to augment our architecture furthe
 
 <img width="769" height="278" alt="image" src="https://github.com/user-attachments/assets/ea3db6bb-3e07-441a-9f8c-d1b3bab9f87a" />
 
-9. Go to https://tinyurl.com/480sysprep and run each line in an elevated Powershell session. Uncomment all commented lines (except for needless ones such as write-host). The power config lines can be skipped. Reboot before running ‘C:\Windows\System32\Sysprep\sysprep.exe /oobe /generalize /unattend:C:\unattend.xml’.
+9. Go to https://tinyurl.com/480sysprep and run each line in an elevated Powershell session. The power config lines can be skipped. Reboot before running ‘C:\Windows\System32\Sysprep\sysprep.exe /oobe /generalize /unattend:C:\unattend.xml’. Once the last command has finished running, wait for it to load.
+
+10. Shut down the VM. Go to Actions > Edit Settings and remove the CD/DVD Drive. Then, go to Actions > Snapshot > Take Snapshot and take a base snapshot for the VM.
+
+<img width="743" height="73" alt="image" src="https://github.com/user-attachments/assets/0e39537a-1a25-4eeb-ad4f-9d7eb1259156" />
+
+<img width="426" height="150" alt="image" src="https://github.com/user-attachments/assets/b1972208-0951-4c8e-aab4-9c8cfd6f7b0e" />
+
+11. 
