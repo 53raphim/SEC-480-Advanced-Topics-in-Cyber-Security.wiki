@@ -10,6 +10,6 @@ Milestone 1 and 2 should be completed, we are going to augment our architecture 
 
 3. Add your ESXi host to /etc/hosts
 
-<img width="438" height="82" alt="image" src="https://github.com/user-attachments/assets/4482d62a-0e6e-477c-b730-16794215967e" />
+<img width="402" height="82" alt="image" src="https://github.com/user-attachments/assets/a651aa94-24f9-4f2c-91d1-0653cb703fe2" />
 
 4. 
