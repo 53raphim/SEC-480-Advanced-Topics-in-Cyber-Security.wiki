@@ -198,7 +198,7 @@ You have been assigned your own physical server, located in a tiny data center i
 
 24. In a command prompt, type "sudo -i". Paste the commands into the elevated command prompt. Select "Y" and hit enter when needed. Once the tasks have completed, enter "shutdown -h now".
 
-25. While it reboots, edit the VM and change the network adapter from VM Network to 480-WAN. Take a base snapshot as well. Re-enter the VM, it will take a while to load in. I thought mine was broken at first since it had a weird error, but it eventually loaded. The error does not seem to affect system functionality.
+25. While it reboots, edit the VM and change the network adapter from VM Network to 480-WAN. Remove the ISO and set it to use the host device. Take a base snapshot as well. Re-enter the VM, it will take a while to load in. I thought mine was broken at first since it had a weird error, but it eventually loaded. The error does not seem to affect system functionality.
 
 <img width="651" height="42" alt="{A2D4CB72-D6C3-474E-AFB0-72EDCCA2E8D5}" src="https://github.com/user-attachments/assets/aad298b9-3863-4bfc-b40d-bf5a68e5134b" />
 
