@@ -6,10 +6,14 @@ Milestone 1 and 2 should be completed, we are going to augment our architecture 
 
 2. On your xubuntu box, use command "sudo nano /etc/netplan/01-network-manager-all.yaml" to configure the network settings to use dc01 as DNS. Then run "sudo netplan apply".
 
-<img width="477" height="275" alt="image" src="https://github.com/user-attachments/assets/acef5a21-ec7b-416f-9d14-5c6506e3e3a8" />
+<img width="526" height="282" alt="image" src="https://github.com/user-attachments/assets/b0f1ea2c-965b-4acf-8201-f5d9fd855432" />
 
 3. Add your ESXi host to /etc/hosts
 
 <img width="402" height="82" alt="image" src="https://github.com/user-attachments/assets/a651aa94-24f9-4f2c-91d1-0653cb703fe2" />
 
-4. 
+4. In the ESXi Host, go to Host > Manage > System > Time & Date > Edit NTP Settings, and add pool.ntp.org as the NTP server.
+
+<img width="650" height="296" alt="image" src="https://github.com/user-attachments/assets/559f05b5-ae69-473a-a460-2e00263cc418" />
+
+5. 
