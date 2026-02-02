@@ -16,4 +16,8 @@ Milestone 1 and 2 should be completed, we are going to augment our architecture 
 
 <img width="650" height="296" alt="image" src="https://github.com/user-attachments/assets/559f05b5-ae69-473a-a460-2e00263cc418" />
 
-5. 
+5. In the settings for the xubuntu box, add a new CD/DVD Drive and select the VCSA ISO that you uploaded earlier. 
+
+<img width="649" height="33" alt="image" src="https://github.com/user-attachments/assets/84e65ad5-5570-4c4f-b657-eca01ca99050" />
+
+6. 
