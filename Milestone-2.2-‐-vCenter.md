@@ -34,3 +34,20 @@ Milestone 1 and 2 should be completed, we are going to augment our architecture 
 
 <img width="619" height="599" alt="image" src="https://github.com/user-attachments/assets/a3560ebe-ca6f-42ea-9154-25a892aea25c" />
 
+8. Once you're done installing, open a web browser and navigate to vcenter.seraphim.local. Log in with your administrator user and password.
+
+<img width="635" height="379" alt="image" src="https://github.com/user-attachments/assets/91b549ea-b537-4df7-85bf-c99e9bbcc020" />
+
+9. Right-click on your domain and select New Datacenter. 
+
+<img width="387" height="108" alt="image" src="https://github.com/user-attachments/assets/92e8fc87-d673-451c-bb6b-b86e92adede9" />
+
+10. Once you've created your datacenter, right-click on it and select Add Host. Fill out your ESXi server address for the IP address. Log in with your preexisting user. Select defaults for everything else and then hit finish. 
+
+<img width="426" height="109" alt="image" src="https://github.com/user-attachments/assets/667df034-3821-4154-9e40-7f930eb3692b" />
+
+11. Wait for it to connect. You should see all of your VMs from the vSphere interface now! 
+
+<img width="256" height="190" alt="image" src="https://github.com/user-attachments/assets/34416a8c-4d9e-4240-a860-2f27a06e43c6" />
+
+
