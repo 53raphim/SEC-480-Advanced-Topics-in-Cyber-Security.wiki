@@ -1,18 +1,5 @@
 This is a continuation milestone 3 where we will finish updating vSphere and configuring our SSO provider.
 
-### Updating vCenter
-
-1. In your xubuntu box, visit vcenter.seraphim.local:5480. The port is important to get to the management interface. Sign in with your root account.
-
-<img width="441" height="467" alt="{2B7961E8-F7A5-4CA4-84E9-1F76E8BA4646}" src="https://github.com/user-attachments/assets/182e18c7-92ea-463e-b678-75af51fa42b5" />
-
-2. Navigate to Update and ensure that you have no updates to install. The lab specifies you may need to update your version.
-
-**Deliverable 1.  Provide Screenshots that show:**
-_Your current vCenter summary page including version (your’s should show an 8.X version that proves you completed an update)_
-
-<img width="780" height="341" alt="{ED52BC3A-6268-40FD-997F-690D6CCFD8F5}" src="https://github.com/user-attachments/assets/9602714a-faf0-46ec-80bf-ca1a2558e5f8" />
-
 ### SSO Integration
 
 1. Your vCenter box should be connected to the proper NTP server. On your DC01 box, log in and open an elevated command prompt. Enter the command *w32tm /config /manualpeerlist:"0.pool.ntp.org 1.pool.ntp.org" /syncfromflags:manual /update* and *w32tm /resync*.
@@ -27,3 +14,10 @@ _Your current vCenter summary page including version (your’s should show an 8.
 
 <img width="465" height="305" alt="{70AF6668-8BFA-4BEA-98C4-3CB11EF80E30}" src="https://github.com/user-attachments/assets/d357f178-a372-4702-937d-96707ed97743" />
 
+4. Restart your vcenter box. It will take a good 10 minutes for the services to start back up.
+
+5. Navigate back to Administration > Single Sign On > Configuration. In the Identity Sources tab, select Add, and add the SERAPHIM.LOCAL domain.
+
+<img width="644" height="326" alt="{60B8EC78-B1FB-4C23-8A23-50FE949D12B7}" src="https://github.com/user-attachments/assets/cb9ce627-d9d4-444d-9584-480cb1b0dcd0" />
+
+6. 
