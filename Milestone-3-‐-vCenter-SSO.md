@@ -19,4 +19,11 @@ _Your current vCenter summary page including version (your’s should show an 8.
 
 <img width="848" height="91" alt="{0F58CAAA-8A5A-4B42-9149-B7F78828D931}" src="https://github.com/user-attachments/assets/e9bd629e-30c5-405f-b4f9-995223ebfedd" />
 
-2. 
+2. Back in vCenter, navigate to Administration > Single Sign On > Configuration. 
+
+<img width="209" height="277" alt="{ABCA3099-67EF-4E79-AD96-FCA277446DD2}" src="https://github.com/user-attachments/assets/96bd143c-d97f-4f7c-a2fc-445599c16b8b" />
+
+3. Navigate to Active Directory Domain and select Join AD. Enter seraphim.local and enter the administrator username for your domain. Note that the username should be administrator@seraphim.local, not root.
+
+<img width="465" height="305" alt="{70AF6668-8BFA-4BEA-98C4-3CB11EF80E30}" src="https://github.com/user-attachments/assets/d357f178-a372-4702-937d-96707ed97743" />
+
