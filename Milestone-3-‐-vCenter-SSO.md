@@ -15,5 +15,8 @@ _Your current vCenter summary page including version (your’s should show an 8.
 
 ### SSO Integration
 
+1. Your vCenter box should be connected to the proper NTP server. On your DC01 box, log in and open an elevated command prompt. Enter the command *w32tm /config /manualpeerlist:"0.pool.ntp.org 1.pool.ntp.org" /syncfromflags:manual /update* and *w32tm /resync*.
 
+<img width="848" height="91" alt="{0F58CAAA-8A5A-4B42-9149-B7F78828D931}" src="https://github.com/user-attachments/assets/e9bd629e-30c5-405f-b4f9-995223ebfedd" />
 
+2. 
