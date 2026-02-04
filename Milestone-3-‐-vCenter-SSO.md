@@ -17,4 +17,4 @@ _Your current vCenter summary page including version (your’s should show an 8.
 
 <img width="253" height="169" alt="{2D5986FF-552A-4934-BD38-19434199B6B0}" src="https://github.com/user-attachments/assets/bfc88407-ae33-4004-bbb9-c285580793e4" />
 
-4. 
+4. Add your
