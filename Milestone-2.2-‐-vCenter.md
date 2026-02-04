@@ -10,7 +10,7 @@ Milestone 1 and 2 should be completed, we are going to augment our architecture 
 
 3. Add your ESXi host to /etc/hosts
 
-<img width="402" height="82" alt="image" src="https://github.com/user-attachments/assets/a651aa94-24f9-4f2c-91d1-0653cb703fe2" />
+<img width="301" height="68" alt="{827F7FC3-BA48-4AB1-8E0B-391757CE7D1D}" src="https://github.com/user-attachments/assets/7b3057e0-9719-48ee-9825-101af0de52c3" />
 
 4. In the ESXi Host, go to Host > Manage > System > Time & Date > Edit NTP Settings, and add pool.ntp.org as the NTP server.
 
