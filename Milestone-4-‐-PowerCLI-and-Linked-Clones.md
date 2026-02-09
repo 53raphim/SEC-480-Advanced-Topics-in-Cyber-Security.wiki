@@ -1,1 +1,1 @@
-f
+In this milestone we will install powershell and powercli on xubuntu-wan and hand extract the base VMs from dc1, xubuntu, and vyos.
