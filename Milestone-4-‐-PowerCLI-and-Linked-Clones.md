@@ -2,7 +2,7 @@ In this milestone we will install powershell and powercli on xubuntu-wan and han
 
 ### PowerCLI Setup
 
-1. Install all the dependencies for PowerCLI and Ansible using [this guide](https://greenmountaincyber.com/docs/topics/vmware/powercli/xubuntu-dependencies/)
+1. Install all the dependencies for PowerCLI and Ansible using [this guide](https://greenmountaincyber.com/docs/topics/vmware/powercli/xubuntu-dependencies/).
 
 
 ### 
