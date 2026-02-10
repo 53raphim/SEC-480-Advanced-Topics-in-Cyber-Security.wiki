@@ -12,7 +12,7 @@ $newVMName = Read-Host "Enter the name for the new VM"
 #Connecting to server
 $vserver = "vcenter.seraphim.local"
 $username = "seraphim-adm@seraphim.local"
-$password = "Ch@mpl@1n!25"
+$password = "YOURPASSWORDHERE"
 Connect-VIServer -Server $vserver -User $username -Password $password
 
 #Source VM
@@ -45,7 +45,7 @@ $newVMName = Read-Host "Enter the name for the new VM"
 #Connecting to server
 $vserver = "vcenter.seraphim.local"
 $username = "seraphim-adm@seraphim.local"
-$password = "Ch@mpl@1n!25"
+$password = "YOURPASSWORDHERE"
 Connect-VIServer -Server $vserver -User $username -Password $password
 
 #Source VM
