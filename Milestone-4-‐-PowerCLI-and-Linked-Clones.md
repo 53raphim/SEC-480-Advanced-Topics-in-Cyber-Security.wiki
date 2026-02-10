@@ -4,7 +4,7 @@ In this milestone we will install powershell and powercli on xubuntu-wan and han
 
 2. Enter "pwsh" to enter the Powershell CLI. Following [this guide](https://greenmountaincyber.com/docs/topics/vmware/powercli/extracting-snapshots/), enter "sudo nano basevms.ps1" and enter the following commands:
                                                            
-#Prompts for variables
+```#Prompts for variables
 $sourceVM = Read-Host "Enter the name of the VM to clone"
 $snapshotName = Read-Host "Enter the snapshot to use for the base image"
 $newVMName = Read-Host "Enter the name for the new VM"
@@ -33,10 +33,11 @@ $newvm | new-snapshot -Name "Base"
 
 #Cleanup temp linked clone
 $linkedvm | Remove-VM
+```
 
 3. Next, enter "sudo nano linkedclones.ps1" and enter the following text:
 
-#Prompts for variables
+```#Prompts for variables
 $sourceVM = Read-Host "Enter the name of the VM to clone"
 $snapshotName = Read-Host "Enter the snapshot to use for the base image"
 $newVMName = Read-Host "Enter the name for the new VM"
@@ -59,4 +60,5 @@ $linkedvm = New-VM -LinkedClone -Name $newVMName -VM $vm -ReferenceSnapshot $sna
 #Add proper network adapter
 Get-NetworkAdapter -VM $linkedvm | Remove-NetworkAdapter -Confirm:$false
 New-NetworkAdapter -Vm $linkedvm -NetworkName "480-WAN" -StartConnected -Type Vmxnet3
+```
 
