@@ -35,7 +35,7 @@ $newvm | new-snapshot -Name "Base"
 $linkedvm | Remove-VM
 ```
 
-3. Next, enter "sudo nano linkedclones.ps1" and enter the following text:
+3. Make sure you change all hard-coded variables to fit the specific names of your server. For example, your datastore will have a different name than mine. Next, enter "sudo nano linkedclones.ps1" and enter the following text:
 
 ```#Prompts for variables
 $sourceVM = Read-Host "Enter the name of the VM to clone"
