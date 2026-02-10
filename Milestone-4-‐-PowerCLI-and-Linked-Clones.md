@@ -62,3 +62,4 @@ Get-NetworkAdapter -VM $linkedvm | Remove-NetworkAdapter -Confirm:$false
 New-NetworkAdapter -Vm $linkedvm -NetworkName "480-WAN" -StartConnected -Type Vmxnet3
 ```
 
+4. 
