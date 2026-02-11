@@ -76,7 +76,7 @@ New-NetworkAdapter -Vm $linkedvm -NetworkName "480-WAN" -StartConnected -Type Vm
 
 7. Once the installation is complete, select Reboot Now, remove the ISO, and select Host Device. In the box, ensure that your netplan file has DHCP enabled.
 
-<img width="363" height="237" alt="image" src="https://github.com/user-attachments/assets/8d62a78f-19df-41cc-8257-7a58fdfd5954" />
+<img width="474" height="206" alt="image" src="https://github.com/user-attachments/assets/aa69b3fe-7965-4bdd-b5ca-0d3fa1d5462a" />
 
 8. Power off the box, and take a snapshot called "Base". Now, you can use the scripts to clone all your VMs, make base VMs, and make linked clones off of those.
 
