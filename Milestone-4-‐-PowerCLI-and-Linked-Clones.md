@@ -62,4 +62,22 @@ Get-NetworkAdapter -VM $linkedvm | Remove-NetworkAdapter -Confirm:$false
 New-NetworkAdapter -Vm $linkedvm -NetworkName "480-WAN" -StartConnected -Type Vmxnet3
 ```
 
-4. 
+4. Upload your ubuntu-25.10-live-server-amd64 ISO to your ISO folder in your datastore.
+
+<img width="592" height="364" alt="image" src="https://github.com/user-attachments/assets/94e48e63-fec6-4ccd-ac68-3871c1013772" />
+
+5. Navigate to Virtual Machines > Create / Register VM and create a VM with default settings. Ensure that you select thin provisioning on the hard disk, and attach the Ubuntu Server ISO.
+
+<img width="901" height="353" alt="image" src="https://github.com/user-attachments/assets/a3a4be49-99d4-4fdf-9e99-a2074a3cdbe5" />
+
+6. Once the VM has been created, power it on and boot into the installer. Create your admin user and install OpenSSH server. 
+
+<img width="1119" height="379" alt="image" src="https://github.com/user-attachments/assets/23344358-c17f-4867-ad33-29085cf6075f" />
+
+7. Once the installation is complete, select Reboot Now, remove the ISO, and select Host Device. In the box, ensure that your netplan file has DHCP enabled.
+
+<img width="363" height="237" alt="image" src="https://github.com/user-attachments/assets/8d62a78f-19df-41cc-8257-7a58fdfd5954" />
+
+8. Power off the box, and take a snapshot called "Base". Now, you can use the scripts to clone all your VMs, make base VMs, and make linked clones off of those.
+
+
