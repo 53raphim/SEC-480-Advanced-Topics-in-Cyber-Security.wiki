@@ -96,4 +96,6 @@ function 480Banner()
 ```
 ```
 
-10. Run another *Import-Module "/home/xubuntu/SEC-480-Advanced-Topics-in-Cyber-Security/modules/480-utils" -Force*, then ensure that *480Connect* works.
+10. Run another *Import-Module "/home/xubuntu/SEC-480-Advanced-Topics-in-Cyber-Security/modules/480-utils" -Force*, then ensure that *480Connect -server "vcenter.seraphim.local"* works.
+
+<img width="317" height="115" alt="image" src="https://github.com/user-attachments/assets/d9f6d6e4-52ff-4b71-80b9-109e237a4618" />
