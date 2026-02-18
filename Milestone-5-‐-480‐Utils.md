@@ -31,3 +31,35 @@ In a previous milestone, we installed powershell and powercli and accessed vsphe
 > git commit -m "message"
 
 > git push
+
+4. Now that Git is configured, we can install VSCode. In your xubuntu terminal, enter "pwsh" and enter the following command:
+
+> sudo snap install code --classic
+
+### Modules
+
+1. Still in Powershell on xubuntu, ensure you are in your Tech Journal directory. Next, run the following commands:
+
+> mkdir modules
+
+> cd ./modules/
+
+> mkdir 480-utils
+
+> cd ./480-utils/
+
+> New-ModuleManifest -Path .\480-utils.psd1 -Author "seraphimgerber" -RootModule '480-utils.psm1' 
+
+> touch 480-utils.psm1
+
+> exit
+
+> git add .
+
+> git commit -m "new stuff yay!"
+
+> git push
+
+2. Once you've exited Powershell and are still in your Tech Journal directory, run *code .* to open VSCode in your directory.
+
+<img width="419" height="70" alt="image" src="https://github.com/user-attachments/assets/b6a3e201-024e-45ef-a5c3-4bcdc19af33c" />
