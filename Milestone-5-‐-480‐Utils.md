@@ -32,7 +32,7 @@ In a previous milestone, we installed powershell and powercli and accessed vsphe
 
 > git push
 
-4. Now that Git is configured, we can install VSCode. In your xubuntu terminal, enter "pwsh" and enter the following command:
+4. Now that Git is configured, we can install VSCode. In your xubuntu terminal, enter *pwsh* and enter the following command:
 
 > sudo snap install code --classic
 
@@ -63,3 +63,29 @@ In a previous milestone, we installed powershell and powercli and accessed vsphe
 2. Once you've exited Powershell and are still in your Tech Journal directory, run *code .* to open VSCode in your directory.
 
 <img width="419" height="70" alt="image" src="https://github.com/user-attachments/assets/b6a3e201-024e-45ef-a5c3-4bcdc19af33c" />
+
+3. In 480-utils.psm1, create your first function, which will be a banner, using the script:
+
+```
+function 480Banner()
+{
+    Write-Host "Hello 480!"
+}
+```
+
+4. Hit Ctrl + S to save the file, then open the terminal using View > Terminal.
+
+<img width="298" height="326" alt="image" src="https://github.com/user-attachments/assets/63587693-1a83-44c5-94c0-06446fe8c2c1" />
+
+5. In the terminal, enter *pwd* and copy your current directory. Next, enter *code $profile* and type the following line:
+
+> $env:PsModulePath = $env:PsModulePath + ":/home/xubuntu/SEC-480-Advanced-Topics-in-Cyber-Security/modules"
+
+6. Hit another Ctrl + S to save the file. Close and reopen VsCode, then in the terminal, run *$env:PSModulePath.*
+
+<img width="318" height="91" alt="image" src="https://github.com/user-attachments/assets/46e36c02-53c0-4edf-b157-bb581e45b624" />
+
+7. Enter the command *Import-Module "/home/xubuntu/SEC-480-Advanced-Topics-in-Cyber-Security/modules/480-utils" -Force*. Now, running the module *480banner* works!
+
+<img width="317" height="72" alt="image" src="https://github.com/user-attachments/assets/848d7dea-0d2c-4381-9ffb-f8712c907b0f" />
+
