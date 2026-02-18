@@ -94,6 +94,19 @@ function 480Banner()
 9. Back in the 480-utils.psm1, enter the following script:
 
 ```
+function 480Connect([string] $server)
+{
+    $conn = $global:DefaultVIServer
+    #checking if we are already connected
+    if ($conn){
+        $msg = "Already connected to: {0}" -f $conn
+
+        Write-Host -ForegroundColor Green $msg
+    }else {
+        $conn = Connect-VIServer -Server $server
+        #if check fails, Connect-VIServer handles exception
+    }
+}
 ```
 
 10. Run another *Import-Module "/home/xubuntu/SEC-480-Advanced-Topics-in-Cyber-Security/modules/480-utils" -Force*, then ensure that *480Connect -server "vcenter.seraphim.local"* works.
