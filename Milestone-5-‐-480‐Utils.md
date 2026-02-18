@@ -89,3 +89,7 @@ function 480Banner()
 
 <img width="317" height="72" alt="image" src="https://github.com/user-attachments/assets/848d7dea-0d2c-4381-9ffb-f8712c907b0f" />
 
+8. Back in the 480-utils.psm1, enter the following script:
+
+```
+```
