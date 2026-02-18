@@ -36,7 +36,7 @@ In a previous milestone, we installed powershell and powercli and accessed vsphe
 
 > sudo snap install code --classic
 
-### Modules
+### PowerCLI and Modules
 
 1. Still in Powershell on xubuntu, ensure you are in your Tech Journal directory. Next, run the following commands:
 
@@ -89,7 +89,11 @@ function 480Banner()
 
 <img width="317" height="72" alt="image" src="https://github.com/user-attachments/assets/848d7dea-0d2c-4381-9ffb-f8712c907b0f" />
 
-8. Back in the 480-utils.psm1, enter the following script:
+8. Run *Install-Module -name VMware.PowerCLI -Scope CurrentUser* to install PowerCLI.
+
+9. Back in the 480-utils.psm1, enter the following script:
 
 ```
 ```
+
+10. Run another *Import-Module "/home/xubuntu/SEC-480-Advanced-Topics-in-Cyber-Security/modules/480-utils" -Force*, then ensure that *480Connect* works.
