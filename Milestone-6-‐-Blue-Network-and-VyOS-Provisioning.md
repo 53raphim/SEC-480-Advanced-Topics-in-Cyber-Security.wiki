@@ -134,3 +134,29 @@ function Set-Network([string] $vmName, [string] $network, [int] $adapterIndex = 
     Write-Host -ForegroundColor Green "Adapter $adapterIndex on '$vmName' set to '$network'."
 }
 ```
+
+### Ansible Ping
+
+1. Inside xubuntu-mgmt, open a terminal and enter the following commands:
+
+> sudo apt update
+
+> sudo apt install ansible -y
+
+> ansible --version
+
+2. Create a directory for ansible and switch to the directory. Make an inventory file and add VMs to it.
+
+> mkdir -p ~/ansible
+
+> cd ~/ansible
+
+> nano ~/ansible/inventory
+
+3. Create an ansible config file.
+
+> nano ~/ansible/ansible.cfg
+
+4. Run an ansible ping.
+
+> ansible all -m ping
