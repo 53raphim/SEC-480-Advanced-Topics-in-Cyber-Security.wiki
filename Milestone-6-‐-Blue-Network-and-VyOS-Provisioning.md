@@ -145,17 +145,25 @@ function Set-Network([string] $vmName, [string] $network, [int] $adapterIndex = 
 
 > ansible --version
 
-2. Create a directory for ansible and switch to the directory. Make an inventory file and add VMs to it.
+2. In your class directory, create a directory for ansible. Make an inventory file and add VMs to it.
 
-> mkdir -p ~/ansible
+> mkdir -p /ansible
 
-> cd ~/ansible
+> cd ansible/
 
-> nano ~/ansible/inventory
+> nano inventory
 
-3. Create an ansible config file.
+<img width="725" height="102" alt="image" src="https://github.com/user-attachments/assets/8bcf7f24-abc0-4114-80af-74596fa19295" />
 
-> nano ~/ansible/ansible.cfg
+3. Still inside the ansible directory, create a .gitignore file and enter your inventory file. This will prevent sensitive information and credentials from being passed to GitHub.
+
+<img width="723" height="121" alt="image" src="https://github.com/user-attachments/assets/006494c1-1597-4892-baf2-b7f9fcff4bac" />
+
+4. Create an ansible config file.
+
+> nano /ansible/ansible.cfg
+
+<img width="705" height="131" alt="image" src="https://github.com/user-attachments/assets/6369bc6b-ccf3-4a30-acf9-623b8eeae174" />
 
 4. Run an ansible ping.
 
