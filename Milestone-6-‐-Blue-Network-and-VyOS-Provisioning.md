@@ -33,7 +33,7 @@ function New-Network([string] $esxi, [string] $switchName, [string] $portGroupNa
 }
 ```
 
-2. Add another function called Get-IP to get the IP, mac address, and first interface of a named VM. See updated [480-utils.psm1](https://github.com/seraphimgerber/SEC-480-Advanced-Topics-in-Cyber-Security/blob/main/modules/480-utils/480-utils.psm1) for reference.
+2. Add another function called Get-IP to get the IP, mac address, and first interface of a named VM. See updated [480-utils.psm1](https://github.com/seraphimgerber/SEC-480-Advanced-Topics-in-Cyber-Security/blob/main/modules/480-utils/480-utils.psm1) for reference. Note that in order to get the IP, your VM will need VMWare Tools on, so you'll need to install it on the box.
 
 ```
 function Get-IP([string] $vmName) {
