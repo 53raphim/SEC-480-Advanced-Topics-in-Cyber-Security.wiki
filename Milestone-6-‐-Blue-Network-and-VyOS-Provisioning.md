@@ -153,7 +153,7 @@ function Set-Network([string] $vmName, [string] $network, [int] $adapterIndex = 
 
 > nano inventory
 
-<img width="725" height="102" alt="image" src="https://github.com/user-attachments/assets/8bcf7f24-abc0-4114-80af-74596fa19295" />
+
 
 3. Still inside the ansible directory, create a .gitignore file and enter your inventory file. This will prevent sensitive information and credentials from being passed to GitHub.
 
@@ -165,6 +165,14 @@ function Set-Network([string] $vmName, [string] $network, [int] $adapterIndex = 
 
 <img width="705" height="131" alt="image" src="https://github.com/user-attachments/assets/6369bc6b-ccf3-4a30-acf9-623b8eeae174" />
 
-4. Run an ansible ping.
+4. Run an ansible ping. If it fails, you may need to install ssh.
+
+> sudo apt install openssh-server -y
+
+> sudo systemctl enable ssh
+
+> sudo systemctl start ssh
 
 > ansible all -m ping
+
+<img width="1251" height="209" alt="image" src="https://github.com/user-attachments/assets/1a5f88b6-4554-4ad4-a186-b427c08f8edc" />
