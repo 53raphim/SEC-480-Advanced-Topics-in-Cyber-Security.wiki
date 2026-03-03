@@ -58,3 +58,7 @@ function Get-IP([string] $vmName) {
     }
 }
 ```
+
+### BlueX-fw and more utility functions
+
+1. Run your cloning script to clone your VyOS base and name it BlueX-fw, replacing X with your super number. For example, mine will be Blue10-fw. Leave the VM powered off.
