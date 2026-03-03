@@ -62,3 +62,75 @@ function Get-IP([string] $vmName) {
 ### BlueX-fw and more utility functions
 
 1. Run your cloning script to clone your VyOS base and name it BlueX-fw, replacing X with your super number. For example, mine will be Blue10-fw. Leave the VM powered off.
+
+2. Make two new functions in 480-utils.psm1 for starting and stopping VMs.
+
+```
+function Start-MyVM([string] $vmName) {
+
+    do {
+        $vm = Get-VM -Name $vmName -ErrorAction SilentlyContinue
+        if (-not $vm) {
+            Write-Host -ForegroundColor Red "VM '$vmName' not found. Try again."
+            $vmName = Read-Host "Enter VM name"
+        }
+    } while (-not $vm)
+
+    if ($vm.PowerState -eq "PoweredOn") {
+        Write-Host -ForegroundColor Yellow "VM '$vmName' is already powered on."
+    } else {
+        Start-VM -VM $vm | Out-Null
+        Write-Host -ForegroundColor Green "VM '$vmName' has been powered on."
+    }
+}
+
+function Stop-MyVM([string] $vmName) {
+
+    do {
+        $vm = Get-VM -Name $vmName -ErrorAction SilentlyContinue
+        if (-not $vm) {
+            Write-Host -ForegroundColor Red "VM '$vmName' not found. Try again."
+            $vmName = Read-Host "Enter VM name"
+        }
+    } while (-not $vm)
+
+    if ($vm.PowerState -eq "PoweredOff") {
+        Write-Host -ForegroundColor Yellow "VM '$vmName' is already powered off."
+    } else {
+        Stop-VM -VM $vm -Confirm:$false | Out-Null
+        Write-Host -ForegroundColor Green "VM '$vmName' has been powered off."
+    }
+}
+```
+
+3. Make a new function for setting a VM's network adapter. Again, see updated [480-utils.psm1](https://github.com/seraphimgerber/SEC-480-Advanced-Topics-in-Cyber-Security/blob/main/modules/480-utils/480-utils.psm1) for reference.
+
+```
+function Set-Network([string] $vmName, [string] $network, [int] $adapterIndex = 0) {
+
+    do {
+        $vm = Get-VM -Name $vmName -ErrorAction SilentlyContinue
+        if (-not $vm) {
+            Write-Host -ForegroundColor Red "VM '$vmName' not found. Try again."
+            $vmName = Read-Host "Enter VM name"
+        }
+    } while (-not $vm)
+
+    do {
+        $net = Get-VirtualNetwork -Name $network -ErrorAction SilentlyContinue
+        if (-not $net) {
+            Write-Host -ForegroundColor Red "Network '$network' not found. Try again."
+            $network = Read-Host "Enter network name"
+        }
+    } while (-not $net)
+
+    $adapter = Get-NetworkAdapter -VM $vm | Select-Object -Index $adapterIndex
+    if (-not $adapter) {
+        Write-Host -ForegroundColor Red "No adapter found at index $adapterIndex on '$vmName'."
+        return
+    }
+
+    Set-NetworkAdapter -NetworkAdapter $adapter -NetworkName $network -Confirm:$false | Out-Null
+    Write-Host -ForegroundColor Green "Adapter $adapterIndex on '$vmName' set to '$network'."
+}
+```
