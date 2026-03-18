@@ -1,3 +1,8 @@
 In this module, we will be deploying 5 linux servers directly to a DHCP enabled BlueX LAN: (3 Rocky Linux and 2 Ubuntu).  Network configuration on FW-Blue1 will be adjusted similarly to the way we provision vyos. We will then adjust the networking configuration on 5 linux hosts.
 
-###
+### Create a Rocky 9.1 Base VM
+
+1. Go to rockylinux.org and download the latest ISO. I've been having issues with 10.1, so I decided to go back a version and install the 9.7 Minimal ISO. 
+
+<img width="1100" height="372" alt="{45783A33-F689-4DBB-A911-50DBEBA77E86}" src="https://github.com/user-attachments/assets/c24f6de4-7b31-4edd-8555-447adff02e51" />
+
