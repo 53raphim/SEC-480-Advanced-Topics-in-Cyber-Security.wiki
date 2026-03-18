@@ -6,3 +6,6 @@ In this module, we will be deploying 5 linux servers directly to a DHCP enabled 
 
 <img width="1100" height="372" alt="{45783A33-F689-4DBB-A911-50DBEBA77E86}" src="https://github.com/user-attachments/assets/c24f6de4-7b31-4edd-8555-447adff02e51" />
 
+2. Upload the ISO to your datastore2 ISO folder.
+
+<img width="982" height="263" alt="{056E5037-169E-4D3D-9BE8-2D952CED1AE9}" src="https://github.com/user-attachments/assets/0cc5b1c6-a2ac-46fa-8c11-934706203ed0" />
