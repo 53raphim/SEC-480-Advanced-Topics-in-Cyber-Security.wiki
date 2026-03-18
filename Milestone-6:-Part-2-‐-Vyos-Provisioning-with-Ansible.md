@@ -6,7 +6,7 @@ This is a continuation of our exploration into Ansible. We’ll be exploring how
 
 > configure
 
-> set interfaces ethernet eth2 address 10.0.17.200/24
+> set interfaces ethernet eth2 address 10.0.17.34/24
 
 > set interfaces ethernet eth3 address 10.0.5.2/24
 
