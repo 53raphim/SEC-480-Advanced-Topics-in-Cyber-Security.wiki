@@ -24,4 +24,4 @@
 
 ### Module 4 - Milestone 7
 
-[Milestone 7 - Deploying and Post Provisioning of BlueX Linux Servers]()
+[Milestone 7 - Deploying and Post Provisioning of BlueX Linux Servers](https://github.com/seraphimgerber/SEC-480-Advanced-Topics-in-Cyber-Security/wiki/Milestone-7-%E2%80%90-Deploying-and-Post-Provisioning-of-BlueX-Linux-Servers)
