@@ -14,4 +14,7 @@ In this module, we will be deploying 5 linux servers directly to a DHCP enabled 
 
 <img width="937" height="266" alt="{42E34CD0-D556-422A-BA35-D68170ECC692}" src="https://github.com/user-attachments/assets/804c236e-be69-4f6b-b927-a5258ac3d811" />
 
-4. Power on the VM, install the OS off the ISO, 
+4. Power on the VM, install the OS off the ISO, then reboot
+
+<img width="942" height="616" alt="{0660C62C-57DF-490A-B1B8-5C9FAFAE416A}" src="https://github.com/user-attachments/assets/82eed9c5-bc19-4ce6-9d12-f0c85d660798" />
+
