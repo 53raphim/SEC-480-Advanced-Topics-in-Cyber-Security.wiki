@@ -10,4 +10,6 @@ In this module, we will be deploying 5 linux servers directly to a DHCP enabled 
 
 <img width="982" height="263" alt="{056E5037-169E-4D3D-9BE8-2D952CED1AE9}" src="https://github.com/user-attachments/assets/0cc5b1c6-a2ac-46fa-8c11-934706203ed0" />
 
-3. 
+3. Go through the steps of creating a new virtual machine using the Rocky ISO. Ensure that it is thin provisioned.
+
+<img width="937" height="266" alt="{42E34CD0-D556-422A-BA35-D68170ECC692}" src="https://github.com/user-attachments/assets/804c236e-be69-4f6b-b927-a5258ac3d811" />
