@@ -27,3 +27,5 @@ The ESXi host evaluation license is only valid for 60 days. It is around that ti
 7. Verify the new 60-day expiration date:
 
 > vim-cmd vimsvc/license --show | grep expirationDate
+
+<img width="574" height="53" alt="image" src="https://github.com/user-attachments/assets/b31738e4-7ee5-43c6-9dff-033e7d9ad248" />
