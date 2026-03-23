@@ -23,6 +23,11 @@ You should get the following output:
 <img width="967" height="91" alt="image" src="https://github.com/user-attachments/assets/84334180-c330-4b48-aaf2-638a97941ce5" />
 
 5. Paste the URL into your browser and it'll directly download the backup files. Ensure that you are replacing the * in the address with your ESXi IP. 
+
+Note that if you wanted to import the backup file, all you'd have to do is SCP it into your ESXi's /tmp/ directory and run the following command:
+
+> vim-cmd hostsvc/firmware/restore_config /tmp/configBundle-[hostname].tgz
+
 ## 1 - Resetting the ESXi Trial License
 
 0. If you backed up your host-level configs, you can skip to step 3.
