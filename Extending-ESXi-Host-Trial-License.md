@@ -60,4 +60,4 @@ Note that if you wanted to import the backup file, all you'd have to do is SCP i
 
 <img width="574" height="53" alt="image" src="https://github.com/user-attachments/assets/b31738e4-7ee5-43c6-9dff-033e7d9ad248" />
 
-8. In your xubuntu-mgmt box, you may have to re-add the host. I removed mine and re-added it to regain connection.
+8. In your xubuntu-mgmt box, you may have to re-add the host on the vCenter interface. I removed mine and re-added it to regain connection.
