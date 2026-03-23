@@ -18,3 +18,7 @@ In this module, we will be deploying 5 linux servers directly to a DHCP enabled 
 
 <img width="942" height="616" alt="{0660C62C-57DF-490A-B1B8-5C9FAFAE416A}" src="https://github.com/user-attachments/assets/82eed9c5-bc19-4ce6-9d12-f0c85d660798" />
 
+5. Following the same steps we have for every other VM, remote the ISO and set it to use the host device after the reboot.
+
+<img width="739" height="46" alt="image" src="https://github.com/user-attachments/assets/df1678bd-b4cc-44e3-8786-a83db10514e6" />
+
