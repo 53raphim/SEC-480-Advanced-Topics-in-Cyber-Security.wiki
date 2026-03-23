@@ -1,8 +1,6 @@
-The ESXi host evaluation license is only valid for 60 days. It is around that time in the semester where licenses are expiring. Since this isn't the first time I've had this issue, I have provided the following documentation on how to extend the license, as well as save all of your configurations and data.
+The ESXi host evaluation license is only valid for 60 days. It is around that time in the semester where licenses are expiring. Since this isn't the first time I've had this issue, I have provided the following documentation on how to extend the license.
 
-## 1 - Exporting ESXi Configuration
-
-First, we are going to export the host-level settings. This includes networking, storage, vSwitch configs, and host settings. It does not include VMs, which will stay on the datastore when we reinstall.
+## Resetting the ESXi Trial License
 
 1. Log in to your ESXi Host Client. 
 
@@ -14,14 +12,18 @@ First, we are going to export the host-level settings. This includes networking,
 
 <img width="630" height="321" alt="image" src="https://github.com/user-attachments/assets/a943bb66-a36c-41ce-8cb2-941e9ab227c4" />
 
-4. Run the following commands:
+4. To delete the expired license file, run the following command:
 
-> vim-cmd hostsvc/firmware/sync_config
+> rm -r -f /etc/vmware/license.cfg
 
-> vim-cmd hostsvc/firmware/backup_config
+5. Next, restore the fresh license from the backup copy:
 
-You should get the following output:
+> cp /etc/vmware/.#license.cfg /etc/vmware/license.cfg
 
-<img width="967" height="91" alt="image" src="https://github.com/user-attachments/assets/84334180-c330-4b48-aaf2-638a97941ce5" />
+6. Next, restart the ESXi management agent.
 
-5. Paste the URL into your browser and it'll directly download the backup files. Ensure that you are replacing the * in the address with your ESXi IP. 
+> /etc/init.d/vpxa restart
+
+7. Verify the new 60-day expiration date:
+
+> vim-cmd vimsvc/license --show | grep expirationDate
