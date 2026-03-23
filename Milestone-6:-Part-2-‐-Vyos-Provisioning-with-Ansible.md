@@ -24,6 +24,6 @@ This is a continuation of our exploration into Ansible. We’ll be exploring how
 
 4. Go into blue10-fw, enter *show configure*, and copy the text. In xubuntu-mgmt, under the ansible folder, make a new file called [config.boot.j2](https://github.com/seraphimgerber/SEC-480-Advanced-Topics-in-Cyber-Security/blob/main/ansible/config.boot.j2). Paste the output of *show configure*, except replace what you'd like to change with variables. 
 
-5. Define the variables in an [ansible playbook](https://github.com/seraphimgerber/SEC-480-Advanced-Topics-in-Cyber-Security/blob/main/ansible/vyos.yml) for vyos provisioning.
+5. Define the variables in an [ansible playbook](https://github.com/seraphimgerber/SEC-480-Advanced-Topics-in-Cyber-Security/blob/main/ansible/vyos.yaml) for vyos provisioning.
 
 6. Run using the *ansible-playbook* command.
