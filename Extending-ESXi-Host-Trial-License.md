@@ -1,4 +1,4 @@
-The ESXi host evaluation license is only valid for 60 days. It is around that time in the semester where licenses are expiring. Since this isn't the first time I've had this issue, I have provided the following documentation on how to extend the license.
+The ESXi host evaluation license is only valid for 60 days. It is around that time in the semester where licenses are expiring. Since this isn't the first time I've had this issue, I have provided the following documentation on how to extend the license. Shoutout to Sam for providing a [reference](https://blog.matrixpost.net/extend-esxi-hosts-trial-evaluation-license-expiration/).
 
 ## 0 - Exporting ESXi Configuration (Optional)
 
