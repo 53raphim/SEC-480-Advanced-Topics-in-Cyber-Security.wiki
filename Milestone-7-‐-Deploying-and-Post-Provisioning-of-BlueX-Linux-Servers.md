@@ -26,3 +26,19 @@ In this module, we will be deploying 5 linux servers directly to a DHCP enabled 
 
 7. I had to install *wget*. Next, I used the command *wget https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/rhel-sealer.sh*, then *chmod +x*'ed it and ran the script. 
 
+8. Once the script is done running, take a snapshot of the Rocky box called "Base".
+
+### DHCP on fw-blue1 and a static route on 480-fw
+
+1. In 480-fw, enter the following commands:
+
+> configure
+
+> set protocols static route 10.0.5.0/24 next-hop 10.0.17.200
+
+> commit
+
+> save
+
+2. 
+
