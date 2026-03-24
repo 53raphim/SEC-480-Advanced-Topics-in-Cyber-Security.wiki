@@ -45,3 +45,8 @@ In this module, we will be deploying 5 linux servers directly to a DHCP enabled 
 3. Run the playbook using the following command:
 
 > ansible-playbook -i fw-blue.yaml dhcp-blue.yaml
+
+4. Next, use your PowerShell script to make 3 Rocky linked clones. Ensure that you are in PowerShell. 
+
+<img width="614" height="422" alt="image" src="https://github.com/user-attachments/assets/407eb3d1-6eda-4feb-98e2-015fe92a12b9" />
+
