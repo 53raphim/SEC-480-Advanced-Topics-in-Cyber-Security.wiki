@@ -26,7 +26,7 @@ In this module, we will be deploying 5 linux servers directly to a DHCP enabled 
 
 7. I had to install *wget*. Next, I used the command *wget https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/rhel-sealer.sh*, then *chmod +x*'ed it and ran the script. 
 
-8. Once the script is done running, take a snapshot of the Rocky box called "Base".
+8. Once the script is done running, reset the network settings to automatic, remove any IP configurations, then take a snapshot of the Rocky box called "Base".
 
 ### DHCP on fw-blue1 and a static route on 480-fw
 
@@ -50,3 +50,8 @@ In this module, we will be deploying 5 linux servers directly to a DHCP enabled 
 
 <img width="614" height="422" alt="image" src="https://github.com/user-attachments/assets/407eb3d1-6eda-4feb-98e2-015fe92a12b9" />
 
+5. Power each box on.
+
+6. Run your "Get-IP" function for each box to ensure the DHCP server is working. It should have an IP on the 10.0.5.0 range. 
+
+<img width="657" height="210" alt="image" src="https://github.com/user-attachments/assets/a2e69183-ae0d-474a-ac94-32636a5ccf8b" />
