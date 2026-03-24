@@ -22,3 +22,7 @@ In this module, we will be deploying 5 linux servers directly to a DHCP enabled 
 
 <img width="739" height="46" alt="image" src="https://github.com/user-attachments/assets/df1678bd-b4cc-44e3-8786-a83db10514e6" />
 
+6. I put the box on 480WAN and set a static IP configuration.
+
+7. I had to install *wget*. Next, I used the command *wget https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/rhel-sealer.sh*, then *chmod +x*'ed it and ran the script. 
+
