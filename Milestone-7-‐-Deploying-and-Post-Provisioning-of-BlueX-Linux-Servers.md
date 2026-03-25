@@ -62,9 +62,9 @@ In this module, we will be deploying 5 linux servers directly to a DHCP enabled 
 
 > ssh-keygen -t rsa -b 4096
 
-2. Create a new [inventory file](https://github.com/seraphimgerber/SEC-480-Advanced-Topics-in-Cyber-Security/new/main/ansible) for the 3 rocky boxes.
+2. Create a new [inventory file](https://github.com/seraphimgerber/SEC-480-Advanced-Topics-in-Cyber-Security/new/main/ansible) for the 3 rocky boxes. Ensure that you are adding your own variables and information as needed.
 
-3. Create a [playbook](https://github.com/seraphimgerber/SEC-480-Advanced-Topics-in-Cyber-Security/tree/main/ansible) to suit the deliverables.
+3. Create a [playbook](https://github.com/seraphimgerber/SEC-480-Advanced-Topics-in-Cyber-Security/tree/main/ansible) to suit the deliverables. 
 
 4. Run the playbook using the following command:
 
