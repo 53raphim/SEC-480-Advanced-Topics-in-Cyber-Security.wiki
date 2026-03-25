@@ -40,7 +40,7 @@ In this module, we will be deploying 5 linux servers directly to a DHCP enabled 
 
 > save
 
-2. Next, create a new [inventory file](https://github.com/seraphimgerber/SEC-480-Advanced-Topics-in-Cyber-Security/new/main/ansible) for fw-blue and a [playbook](https://github.com/seraphimgerber/SEC-480-Advanced-Topics-in-Cyber-Security/blob/main/ansible/dhcp-blue) for DHCP. 
+2. Next, create a new [inventory file](https://github.com/seraphimgerber/SEC-480-Advanced-Topics-in-Cyber-Security/blob/main/ansible/fw-blue.yaml) for fw-blue and a [playbook](https://github.com/seraphimgerber/SEC-480-Advanced-Topics-in-Cyber-Security/blob/main/ansible/dhcp-blue.yaml) for DHCP. 
 
 3. Run the playbook using the following command:
 
