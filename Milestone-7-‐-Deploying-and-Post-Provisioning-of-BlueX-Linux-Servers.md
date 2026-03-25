@@ -55,3 +55,6 @@ In this module, we will be deploying 5 linux servers directly to a DHCP enabled 
 6. Run your "Get-IP" function for each box to ensure the DHCP server is working. It should have an IP on the 10.0.5.0 range. 
 
 <img width="657" height="210" alt="image" src="https://github.com/user-attachments/assets/a2e69183-ae0d-474a-ac94-32636a5ccf8b" />
+
+### Post Provisioning Rocky 1-3 with Ansible
+
