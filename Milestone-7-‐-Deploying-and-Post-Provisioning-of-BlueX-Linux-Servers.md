@@ -72,4 +72,7 @@ In this module, we will be deploying 5 linux servers directly to a DHCP enabled 
 
 ### Post Provisioning Ubuntu 1-2 with Ansible
 
-1. 
+1. Use your PowerShell script to make 2 Ubuntu linked clones.
+
+<img width="660" height="155" alt="image" src="https://github.com/user-attachments/assets/cb3b3171-10ea-4a71-9df2-0139729126ac" />
+
