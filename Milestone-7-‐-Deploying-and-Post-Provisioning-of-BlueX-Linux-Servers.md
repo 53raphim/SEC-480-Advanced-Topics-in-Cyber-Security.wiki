@@ -76,3 +76,5 @@ In this module, we will be deploying 5 linux servers directly to a DHCP enabled 
 
 <img width="660" height="155" alt="image" src="https://github.com/user-attachments/assets/cb3b3171-10ea-4a71-9df2-0139729126ac" />
 
+2. Power on the boxes and use your "Get-IP" function to get the IP addresses for the inventory file.
+
