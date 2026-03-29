@@ -78,3 +78,12 @@ In this module, we will be deploying 5 linux servers directly to a DHCP enabled 
 
 2. Power on the boxes and use your "Get-IP" function to get the IP addresses for the inventory file.
 
+<img width="658" height="149" alt="image" src="https://github.com/user-attachments/assets/20074f8d-8928-4e38-a499-2a3206471407" />
+
+3. Copy the rocky.yaml into a new file called ubuntu.yaml and fill in the blanks with the proper information.
+
+4. Do the same for the ubuntu-playbook. Be mindful of indentation and syntax.
+
+5. Run the playbook using the following command:
+
+> ansible-playbook -i ubuntu.yaml --ask-pass ubuntu-playbook.yaml -K
