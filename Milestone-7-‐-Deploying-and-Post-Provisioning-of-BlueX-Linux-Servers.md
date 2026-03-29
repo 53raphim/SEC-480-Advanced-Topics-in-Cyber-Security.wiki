@@ -69,3 +69,7 @@ In this module, we will be deploying 5 linux servers directly to a DHCP enabled 
 4. Run the playbook using the following command:
 
 > ansible-playbook -i rocky.yaml --ask-pass rocky-playbook.yaml -K
+
+### Post Provisioning Ubuntu 1-2 with Ansible
+
+1. 
