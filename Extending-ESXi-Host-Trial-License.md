@@ -70,17 +70,36 @@ When the solution above no longer works, here is how you can insert your license
 
 <img width="470" height="158" alt="image" src="https://github.com/user-attachments/assets/afcf7bf5-e0e8-4d7d-b59d-c3e74c93dc0e" />
 
-2. Enter the license key and hit Check License. Once it goes through, select Assign License.
+2. Enter the vSphere ESXi Enterprise Plus license key and hit Check License. Once it goes through, select Assign License.
 
 <img width="596" height="296" alt="image" src="https://github.com/user-attachments/assets/2eeb6d21-2467-4dbb-b6c7-9707020811c0" />
+
+3. In your mgmt box, navigate to your vCenter interface and log in. In the Menu, navigate to Administration.
+
+<img width="211" height="347" alt="image" src="https://github.com/user-attachments/assets/0553b057-f5a5-47cc-bf62-eac3a07e8a1c" />
+
+4. Under Licensing, select Licenses and click Add New License.
+
+<img width="703" height="276" alt="image" src="https://github.com/user-attachments/assets/e778296c-2f6a-4d5a-8d82-2cf5fc0a27c0" />
+
+5. Paste in your vSphere Standard license key and select Next until you can Finish.
+
+<img width="602" height="177" alt="image" src="https://github.com/user-attachments/assets/7279a30f-63a2-47ad-aeb4-063dfbc03097" />
+
+6. Navigate to the Assets tab, select your host, and click Assign License to apply your license.
+
+<img width="1295" height="301" alt="image" src="https://github.com/user-attachments/assets/4b7aefbf-45d1-4678-8a27-b9337a7d5ceb" />
+
+<img width="1120" height="552" alt="image" src="https://github.com/user-attachments/assets/d6d00834-b03c-4e19-b606-648438614632" />
+
+---
 
 <details>
   <summary>License Keys</summary>
   
 | Version | Key |
-|-|-|- |
-| vSphere 8.0 Standard | 4F282-0MLD2-M8869-T89G0-CF240
- |
+|-|-|
+| vSphere 8.0 Standard | 4F282-0MLD2-M8869-T89G0-CF240 |
 | vSphere ESXi 8.0 Enterprise Plus | 4F40H-4ML1K-M89U0-0C2N4-1AKL4 | 
   
 </details>
