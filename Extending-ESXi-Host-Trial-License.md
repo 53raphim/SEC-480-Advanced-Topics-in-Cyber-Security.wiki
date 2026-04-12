@@ -61,3 +61,26 @@ Note that if you wanted to import the backup file, all you'd have to do is SCP i
 <img width="574" height="53" alt="image" src="https://github.com/user-attachments/assets/b31738e4-7ee5-43c6-9dff-033e7d9ad248" />
 
 8. In your xubuntu-mgmt box, you may have to re-add the host on the vCenter interface. I removed mine and re-added it to regain connection.
+
+## 2 - Inserting License Keys
+
+When the solution above no longer works, here is how you can insert your license keys.
+
+1. In your ESXi Host Client, navigate to Host > Manage > Licensing and select Assign License.
+
+<img width="470" height="158" alt="image" src="https://github.com/user-attachments/assets/afcf7bf5-e0e8-4d7d-b59d-c3e74c93dc0e" />
+
+2. Enter the license key and hit Check License. Once it goes through, select Assign License.
+
+<img width="596" height="296" alt="image" src="https://github.com/user-attachments/assets/2eeb6d21-2467-4dbb-b6c7-9707020811c0" />
+
+<details>
+  <summary>License Keys</summary>
+  
+| Version | Key |
+|-|-|- |
+| vSphere 8.0 Standard | 4F282-0MLD2-M8869-T89G0-CF240
+ |
+| vSphere ESXi 8.0 Enterprise Plus | 4F40H-4ML1K-M89U0-0C2N4-1AKL4 | 
+  
+</details>
