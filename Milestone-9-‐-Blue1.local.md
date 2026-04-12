@@ -1,1 +1,1 @@
-g
+In this milestone you will deploy active directory domain services to our BLUE1-LAN using a combination of PowerCLI and Ansible.
