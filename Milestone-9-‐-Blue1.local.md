@@ -14,3 +14,31 @@ In this milestone you will deploy active directory domain services to our BLUE1-
 
 <img width="657" height="145" alt="image" src="https://github.com/user-attachments/assets/2c994a6f-1eaf-475a-9a41-60679e42e3bb" />
 
+4. In [480-utils.psm1](https://github.com/53raphim/SEC-480-Advanced-Topics-in-Cyber-Security/blob/main/modules/480-utils/480-utils.psm1), add a new function for setting a static IP for Windows systems.
+
+```
+function Set-WindowsIP([string] $vmName, [string] $ip, [string] $subnet, [string] $gateway, [string] $dns, [string] $guestUser) {
+
+    do {
+        $vm = Get-VM -Name $vmName -ErrorAction SilentlyContinue
+        if (-not $vm) {
+            Write-Host -ForegroundColor Red "VM '$vmName' not found. Try again."
+            $vmName = Read-Host "Enter VM name"
+        }
+    } while (-not $vm)
+
+    $securePass = Read-Host "Enter guest password for '$vmName'" -AsSecureString
+    $plainPass = [System.Net.NetworkCredential]::new("", $securePass).Password
+
+    $script = "netsh interface ip set address name=`"Ethernet0`" static $ip $subnet $gateway`nnetsh interface ip set dns name=`"Ethernet0`" static $dns"
+
+    Invoke-VMScript -VM $vm -ScriptText $script -GuestUser $guestUser -GuestPassword $plainPass -ScriptType Bat
+    Write-Host -ForegroundColor Green "Static IP $ip set on '$vmName'."
+}
+```
+
+5. In [480driver.ps1[(https://github.com/53raphim/SEC-480-Advanced-Topics-in-Cyber-Security/blob/main/480driver.ps1), restructure it to a menu and add a new section.
+
+6. Run 480driver.ps1 and use the set Windows IP function.
+
+### ADDS Deployment over Ansible
