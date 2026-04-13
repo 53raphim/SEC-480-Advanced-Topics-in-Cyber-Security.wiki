@@ -45,7 +45,7 @@ function Set-WindowsIP([string] $vmName, [string] $ip, [string] $subnet, [string
 
 1. Create a [windows.yaml](https://github.com/53raphim/SEC-480-Advanced-Topics-in-Cyber-Security/blob/main/ansible/windows.yml) inventory file.
 
-2. Create a playbook for [dc-blue1].
+2. Create a playbook for [dc-blue1](https://github.com/53raphim/SEC-480-Advanced-Topics-in-Cyber-Security/blob/main/ansible/dc-blue1.yaml).
 
 3. SSH into dc-blue1 and enter the following commands:
 
