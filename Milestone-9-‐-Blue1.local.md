@@ -43,7 +43,7 @@ function Set-WindowsIP([string] $vmName, [string] $ip, [string] $subnet, [string
 
 ### ADDS Deployment over Ansible
 
-1. Create a [windows.yaml](https://github.com/53raphim/SEC-480-Advanced-Topics-in-Cyber-Security/edit/main/ansible/windows.yaml) inventory file.
+1. Create a [windows.yaml](https://github.com/53raphim/SEC-480-Advanced-Topics-in-Cyber-Security/blob/main/ansible/windows.yml) inventory file.
 
 2. Create a playbook for [dc-blue1].
 
@@ -54,3 +54,16 @@ function Set-WindowsIP([string] $vmName, [string] $ip, [string] $subnet, [string
 > winrm set winrm/config/service/auth @{Basic="true"}
 
 > winrm set winrm/config/service @{AllowUnencrypted="true"}
+
+4. Run the playbook using ansible-playbook -i windows.yml dc-blue1.yaml
+
+5. Verify by SSHing in and running the following commands:
+
+> hostname
+
+> whoami
+
+> Get-ADGroupMember -Identity "Domain Admins"
+
+> Get-ADOrganizationalUnit -LDAPFilter '(name=*)' -SearchBase 'OU=BLUE1,DC=BLUE1,DC=LOCAL' | Format-Table Name
+
