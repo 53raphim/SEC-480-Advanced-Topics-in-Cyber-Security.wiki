@@ -37,8 +37,20 @@ function Set-WindowsIP([string] $vmName, [string] $ip, [string] $subnet, [string
 }
 ```
 
-5. In [480driver.ps1[(https://github.com/53raphim/SEC-480-Advanced-Topics-in-Cyber-Security/blob/main/480driver.ps1), restructure it to a menu and add a new section.
+5. In [480driver.ps1](https://github.com/53raphim/SEC-480-Advanced-Topics-in-Cyber-Security/blob/main/480driver.ps1), restructure it to a menu and add a new section.
 
 6. Run 480driver.ps1 and use the set Windows IP function.
 
 ### ADDS Deployment over Ansible
+
+1. Create a [windows.yaml](https://github.com/53raphim/SEC-480-Advanced-Topics-in-Cyber-Security/edit/main/ansible/windows.yaml) inventory file.
+
+2. Create a playbook for [dc-blue1].
+
+3. SSH into dc-blue1 and enter the following commands:
+
+> cmd
+
+> winrm set winrm/config/service/auth @{Basic="true"}
+
+> winrm set winrm/config/service @{AllowUnencrypted="true"}
